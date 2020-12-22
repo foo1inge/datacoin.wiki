@@ -1,3 +1,5 @@
-Welcome to the datacoin wiki!
+To visitors, it looks like datacoin has moved.  The new github project has a wiki.
 
-I make this page in 2020.  It has been some time since datacoin has had an update.  Please add here any notes you have.
+https://bitcointalk.org/index.php?topic=2188160.0
+https://github.com/datacoinproject/datacoin
+http://www.datacoininfo.org/
